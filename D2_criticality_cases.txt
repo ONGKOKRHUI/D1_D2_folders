@@ -1,0 +1,3 @@
+Progress: LOW, MEDIUM, HIGH
+Weight: LOW, MEDIUM, HIGH
+DaysLeft: LOW, MEDIUM, HIGH

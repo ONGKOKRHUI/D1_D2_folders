@@ -1,0 +1,253 @@
+"""
+Main user menu
+"""
+==================================
+|        UniTask Manager         |
+==================================
+
+1. View Courses & Assignments
+2. Add New Course
+3. Add New Assignment
+4. Update Assignment Status
+5. Filter Assignment using Deadlines
+6. Display Assignment by Criticality
+7. Quit
+
+Enter your choice: 1
+"""
+This choice lists out all current courses and assignments
+with their details using str representation
+"""
+=============================================
+|        All Courses and Assignments        |
+=============================================
+
+--- FIT2107: Software Quality and Testing ---
+[ ] Assignment 1 (D1 Pitch) - Due: 2025-09-15 [Weight: 40%]
+    - [x] Draft project idea
+    - [ ] Write up pitch document
+    - [ ] Submit to OnTrack
+[ ] Assignment 2 (Project) - Due: 2025-10-20 [Weight: 60%]
+    - [ ] Set up repository
+    - [ ] Implement feature X
+ 
+ --- FIT2099: Object Oriented Design and Implementation ---
+[ ] Assignment 1 (Mini Project) - Due: 2025-09-15 [Weight: 10%]
+    - [x] Draft project idea
+    - [x] Develop project using Agile Methodology
+    - [ ] Physical Interview
+[ ] Assignment 2 (Code a Game) - Due: 2025-10-20 [Weight: 90%]
+    - [ ] Set up repository
+    - [ ] Implement feature K
+
+==================================
+|        UniTask Manager         |
+==================================
+
+1. View Courses & Assignments
+2. Add New Course
+3. Add New Assignment
+4. Update Assignment Status
+5. Filter Assignment using Deadlines
+6. Display Assignment by Criticality
+7. Quit
+
+Enter your choice: 2
+"""
+This choice allows user to create a new course
+and compares the unit code with saved course
+Since it is assumed there are no repeated unit codes
+#ERROR MESSAGE
+Sorry the course with code FIT2014 has been created
+will be prompted for repeated units
+"""
+================================
+|      Creating New Course     |
+================================
+Enter new course code: FIT2014
+Enter course name: Theory of Computation
+
+Your new course --FIT2014 Theory of Computation--
+is successfully created!
+
+==================================
+|        UniTask Manager         |
+==================================
+
+1. View Courses & Assignments
+2. Add New Course
+3. Add New Assignment
+4. Update Assignment Status
+5. Filter Assignment using Deadlines
+6. Display Assignment by Criticality
+7. Quit
+
+Enter your choice: 3
+"""
+This choice allows user to add a new assignment
+for any of the saved courses
+After entering details, the assignment status 
+is automatically set to not started
+"""
+==================================
+|      Adding New Assignment     |
+==================================
+Enter the course code for this assignment: FIT2107
+Enter course name: Software Quality and Testing
+
+--- New Assignment for FIT2107 Software Quality and Testing ---
+Assignment Title: White Box Testing
+Assignment Weight: 30%
+Assignment due in ? days: 20
+Enter tasks for the assignment (Enter 'n' to stop adding)
+Task 1: Study white box testing strategies
+Task 2: Learn coverage calculation methods
+Task 3: n
+
+Your new assignment --White Box Testing--
+is successfully created!
+
+==================================
+|        UniTask Manager         |
+==================================
+
+1. View Courses & Assignments
+2. Add New Course
+3. Add New Assignment
+4. Update Assignment Status
+5. Filter Assignment using Deadlines
+6. Display Assignment by Criticality
+7. Quit
+
+Enter your choice: 4
+"""
+This choice allows user to update an assignment task
+for any of the saved assignments
+If the task was not done it is marked as done
+otherwise, it's status is reverted to not done
+"""
+==================================
+|    Update Assignment Status    |
+==================================
+Enter the course code for this assignment: FIT2107
+Enter course name: Software Quality and Testing
+
+--- Update Assignment FIT2107 Software Quality and Testing ---
+Assignment Title: White Box Testing
+Which Task are you updating
+1: Study white box testing strategies [ ]
+2: Learn coverage calculation methods [ ]
+Enter task number: 1
+
+Task 1 --Study white box testing strategies--
+for FIT2107 Assignment --White Box Testing--
+is marked as done!
+
+==================================
+|        UniTask Manager         |
+==================================
+
+1. View Courses & Assignments
+2. Add New Course
+3. Add New Assignment
+4. Update Assignment Status
+5. Filter Assignment using Deadlines
+6. Display Assignment by Criticality
+7. Quit
+
+Enter your choice: 5
+"""
+This choice allows user to filter assignments based on the deadlines
+Internally, the assignments are filtered according to the deadlines
+then only those within the dateline range selected by user is displayed
+"""
+=======================================
+|    Filter Assignments by Deadlines  |
+=======================================
+Enter the number of days till deadline: 5
+
+--- FIT2107: Software Quality and Testing ---
+[ ] Assignment 1 (D1 Pitch) - Due: 2025-09-15 [Weight: 40%]
+    - [x] Draft project idea
+    - [ ] Write up pitch document
+    - [ ] Submit to OnTrack
+ 
+ --- FIT2099: Object Oriented Design and Implementation ---
+[ ] Assignment 1 (Mini Project) - Due: 2025-09-15 [Weight: 10%]
+    - [x] Draft project idea
+    - [x] Develop project using Agile Methodology
+    - [ ] Physical Interview
+
+
+==================================
+|        UniTask Manager         |
+==================================
+
+1. View Courses & Assignments
+2. Add New Course
+3. Add New Assignment
+4. Update Assignment Status
+5. Filter Assignment using Deadlines
+6. Display Assignment by Criticality
+7. Quit
+
+Enter your choice: 6
+"""
+This choice allows user to filter assignments based on the criticality of
+the assignment which are DANGER, HIGH, MEDIUM, LOW
+Criticality is auto handled internally using a logic function
+that takes the assignment weight, due date, and current progress
+into consideration.
+"""
+=========================================
+|    Filter Assignments by Criticality  |
+=========================================
+
+--- FIT2107: Software Quality and Testing ---
+CRITICALITY: DANGER
+[ ] Assignment 1 (D1 Pitch) - Due: 2025-09-15 [Weight: 40%]
+    - [x] Draft project idea
+    - [ ] Write up pitch document
+    - [ ] Submit to OnTrack
+ 
+--- FIT2099: Object Oriented Design and Implementation ---
+CRITICALITY: DANGER
+[ ] Assignment 1 (Mini Project) - Due: 2025-09-15 [Weight: 10%]
+    - [x] Draft project idea
+    - [x] Develop project using Agile Methodology
+    - [ ] Physical Interview
+ 
+--- FIT2099: Object Oriented Design and Implementation ---
+CRITICALITY: HIGH
+[ ] Assignment 2 (Code a Game) - Due: 2025-10-20 [Weight: 90%]
+    - [ ] Set up repository
+    - [ ] Implement feature K
+    
+--- FIT2107: Software Quality and Testing ---
+CRITICALITY: MEDIUM
+[ ] Assignment 2 (Project) - Due: 2025-10-20 [Weight: 60%]
+    - [ ] Set up repository
+    - [ ] Implement feature X
+ 
+ --- FIT2107 Software Quality and Testing ---
+ CRITICALITY: LOW
+[ ] Assignment 3 (White Box Testing) - Due: 2025-10-30 [Weight: 30%]
+    - [ ] Study white box testing strategies
+    - [ ] Learn coverage calculation methods
+   
+==================================
+|        UniTask Manager         |
+==================================
+
+1. View Courses & Assignments
+2. Add New Course
+3. Add New Assignment
+4. Update Assignment Status
+5. Filter Assignment using Deadlines
+6. Display Assignment by Criticality
+7. Quit
+
+Enter your choice: 7
+"""
+This choice quits the program and updates data in the json data files
+"""
