@@ -1,0 +1,4 @@
+# file: /app/src/data_handler.py
+# hypothesis_version: 6.148.3
+
+['%Y-%m-%d', 'assignments', 'code', 'completed', 'description', 'due_date', 'name', 'r', 'tasks', 'title', 'w', 'weight']

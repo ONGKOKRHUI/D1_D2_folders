@@ -1,0 +1,4 @@
+# file: /app/src/models/assignment.py
+# hypothesis_version: 6.148.3
+
+[100, '%Y-%m-%d', 'x']
