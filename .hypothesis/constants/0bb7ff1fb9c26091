@@ -1,0 +1,4 @@
+# file: /app/src/logic/criticality_analyzer.py
+# hypothesis_version: 6.148.3
+
+['COMPLETED', 'DANGER', 'HIGH', 'LOW', 'MEDIUM']
